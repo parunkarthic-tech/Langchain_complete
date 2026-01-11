@@ -1,0 +1,5 @@
+langchain-core
+langchain-community
+# google-genai
+pydantic
+python-dotenv
